@@ -1,0 +1,33 @@
+{
+  "hosting": {
+    "public": "dist",
+    "ignore": ["firebase.json", "**/.*"],
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "redirects": [
+      { "source": "/index.html", "destination": "/ja/", "type": 301 },
+      { "source": "/about.html", "destination": "/ja/company/", "type": 301 },
+      { "source": "/product.html", "destination": "/ja/products/", "type": 301 },
+      { "source": "/contact.html", "destination": "/ja/contact/", "type": 301 },
+      { "source": "/privacy.html", "destination": "/ja/privacy/", "type": 301 },
+      { "source": "/service.html", "destination": "/ja/", "type": 301 },
+      { "source": "/focus.html", "destination": "/ja/", "type": 301 },
+      { "source": "/news.html", "destination": "/ja/", "type": 301 }
+    ],
+    "headers": [
+      {
+        "source": "/_astro/**",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      },
+      {
+        "source": "**",
+        "headers": [
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+          { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
+          { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://forms.zohopublic.com https://forms.zohopublic.jp; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" }
+        ]
+      }
+    ]
+  }
+}

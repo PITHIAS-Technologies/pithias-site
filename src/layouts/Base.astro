@@ -1,0 +1,73 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/noto-sans-jp';
+import '../styles/global.css';
+import { t, pathFor, languages, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  slug: string; // '' for the top page
+  title?: string;
+  description?: string;
+  langRedirect?: boolean; // only the English top page
+}
+const { lang, slug, title, description, langRedirect = false } = Astro.props;
+const other: Lang = lang === 'en' ? 'ja' : 'en';
+const site = 'PITHIAS Technologies';
+const fullTitle = title ? `${title} | ${site}` : site;
+const canonical = new URL(pathFor(lang, slug), Astro.site);
+const altEn = new URL(pathFor('en', slug), Astro.site);
+const altJa = new URL(pathFor('ja', slug), Astro.site);
+const nav = ['products', 'company', 'contact'] as const;
+// Cloudflare Web Analytics (cookie-free). Token is public; set it in .env as PUBLIC_CF_BEACON_TOKEN.
+const beacon = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {langRedirect && <script is:inline src="/lang-redirect.js"></script>}
+    <title>{fullTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={altEn} />
+    <link rel="alternate" hreflang="ja" href={altJa} />
+    <link rel="alternate" hreflang="x-default" href={altEn} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site} />
+    <meta property="og:title" content={fullTitle} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'ja_JP'} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href={pathFor(lang, '')}>PITHIAS</a>
+        <nav class="site-nav" aria-label="Main">
+          {nav.map((s) => (
+            <a href={pathFor(lang, s)} aria-current={s === slug ? 'page' : undefined}>{t(lang, `nav.${s}`)}</a>
+          ))}
+        </nav>
+        <div class="lang-switch">
+          <a href={pathFor(other, slug)} hreflang={other} lang={other}>{languages[other]}</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <a href={pathFor(lang, 'privacy')}>{t(lang, 'footer.privacy')}</a>
+        <a href={pathFor(lang, 'tokushoho')}>{t(lang, 'footer.tokushoho')}</a>
+        <span class="copy">© {new Date().getFullYear()} PITHIAS Technologies</span>
+      </div>
+    </footer>
+    {beacon && (
+      <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: beacon })}></script>
+    )}
+  </body>
+</html>

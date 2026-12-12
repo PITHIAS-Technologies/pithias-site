@@ -1,0 +1,20 @@
+---
+// A page whose text lives in src/text/<lang>/<slug>.md
+import Base from '../layouts/Base.astro';
+import type { Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props;
+const files = import.meta.glob<any>('../text/*/*.md', { eager: true });
+const page = files[`../text/${lang}/${slug}.md`];
+if (!page) throw new Error(`Missing text: src/text/${lang}/${slug}.md`);
+const { Content, frontmatter } = page;
+---
+<Base lang={lang} slug={slug} title={frontmatter.title} description={frontmatter.description}>
+  <article class="wrap">
+    <div class="prose narrow">
+      <h1>{frontmatter.title}</h1>
+      <Content />
+    </div>
+  </article>
+</Base>

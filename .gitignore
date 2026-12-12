@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.firebase/
+*.log
+.env
+.env.*
+# Firebase / GCP credentials must never be committed
+*service-account*.json
+*-firebase-adminsdk-*.json
+

@@ -1,0 +1,36 @@
+---
+// Top page. Text lives in src/text/<lang>/home.md (frontmatter).
+import Base from '../layouts/Base.astro';
+import { t, pathFor, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const files = import.meta.glob<any>('../text/*/home.md', { eager: true });
+const { frontmatter: fm } = files[`../text/${lang}/home.md`];
+---
+<Base lang={lang} slug="" description={fm.description} langRedirect={lang === 'en'}>
+  <div class="wrap">
+    <section class="hero">
+      <h1>{fm.tagline}</h1>
+      <div class="thread">
+        {fm.thread.map((line: string) => <p>{line}</p>)}
+      </div>
+    </section>
+
+    <h2 class="section-title">{t(lang, 'home.products')}</h2>
+    <div class="cards">
+      {fm.products.map((p: any) => (
+        <a class="card" href={p.href ?? `${pathFor(lang, 'products')}#${p.id}`}>
+          <h3>{p.name}</h3>
+          <p>{p.summary}</p>
+          {p.note && <span class="note">{p.note}</span>}
+        </a>
+      ))}
+    </div>
+
+    <section class="cta">
+      <p>{fm.cta}</p>
+      <a class="button" href={pathFor(lang, 'contact')}>{t(lang, 'home.contact')}</a>
+    </section>
+  </div>
+</Base>

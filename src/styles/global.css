@@ -50,6 +50,8 @@ main { padding: 3.5rem 0 5rem; min-height: 60vh; }
 
 /* Home */
 .hero h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.2; margin: 0 0 1.75rem; letter-spacing: -0.02em; max-width: 22ch; }
+h1, h2, h3 { text-wrap: balance; }
+:lang(ja) h1, :lang(ja) h2, :lang(ja) h3 { word-break: auto-phrase; }
 :lang(ja) .hero h1 { letter-spacing: 0; max-width: none; }
 .thread { color: var(--muted); max-width: var(--narrow); }
 .thread p { margin: 0 0 0.6rem; }
@@ -57,6 +59,8 @@ main { padding: 3.5rem 0 5rem; min-height: 60vh; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
 .card { display: block; padding: 1.5rem; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); text-decoration: none; transition: border-color .15s; }
 .card:hover { border-color: var(--brand); }
+.card.static:hover { border-color: var(--line); }
+.card.static h3 { color: var(--ink); }
 .card h3 { margin: 0 0 0.5rem; font-size: 1.15rem; color: var(--brand); }
 .card p { margin: 0; color: var(--muted); font-size: 0.975rem; }
 .card .note { display: block; margin-top: 0.75rem; font-size: 0.8rem; color: var(--muted); }

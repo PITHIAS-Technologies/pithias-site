@@ -19,13 +19,17 @@ const { frontmatter: fm } = files[`../text/${lang}/home.md`];
 
     <h2 class="section-title">{t(lang, 'home.products')}</h2>
     <div class="cards">
-      {fm.products.map((p: any) => (
-        <a class="card" href={p.href ?? `${pathFor(lang, 'products')}#${p.id}`}>
-          <h3>{p.name}</h3>
-          <p>{p.summary}</p>
-          {p.note && <span class="note">{p.note}</span>}
-        </a>
-      ))}
+      {fm.products.map((p: any) => {
+        const Tag = p.link === false ? 'div' : 'a';
+        const href = p.link === false ? undefined : (p.href ?? `${pathFor(lang, 'products')}#${p.id}`);
+        return (
+          <Tag class:list={['card', { static: p.link === false }]} href={href}>
+            <h3>{p.name}</h3>
+            <p>{p.summary}</p>
+            {p.note && <span class="note">{p.note}</span>}
+          </Tag>
+        );
+      })}
     </div>
 
     <section class="cta">

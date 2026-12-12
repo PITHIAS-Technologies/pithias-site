@@ -15,6 +15,28 @@ src/text/ja/<page>.md
 
 The top page (`home.md`) keeps its text in the frontmatter.
 
+## Blog posts
+
+Posts are Markdown files, one per language:
+
+```
+src/content/blog/en/<slug>.md
+src/content/blog/ja/<slug>.md
+```
+
+Use the same `<slug>` for a post and its translation. A post may exist in one language only.
+
+```yaml
+---
+title: Post title
+description: One line for the post list and search results.
+date: 2026-12-20
+draft: false   # true keeps it out of the build
+---
+```
+
+Drafts are written outside this repository and moved in when they are ready to publish.
+
 ## Local preview
 
 ```sh

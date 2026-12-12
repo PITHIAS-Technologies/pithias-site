@@ -10,15 +10,20 @@ interface Props {
   title?: string;
   description?: string;
   langRedirect?: boolean; // only the English top page
+  paths?: Partial<Record<Lang, string>>; // this page in each language; a missing language has no translation
+  switchHref?: string; // where the language switch goes when there is no translation
+  ogType?: string;
 }
-const { lang, slug, title, description, langRedirect = false } = Astro.props;
+const { lang, slug, title, description, langRedirect = false, switchHref, ogType = 'website' } = Astro.props;
+const paths = Astro.props.paths ?? { en: pathFor('en', slug), ja: pathFor('ja', slug) };
 const other: Lang = lang === 'en' ? 'ja' : 'en';
 const site = 'PITHIAS Technologies';
 const fullTitle = title ? `${title} | ${site}` : site;
-const canonical = new URL(pathFor(lang, slug), Astro.site);
-const altEn = new URL(pathFor('en', slug), Astro.site);
-const altJa = new URL(pathFor('ja', slug), Astro.site);
-const nav = ['products', 'company', 'contact'] as const;
+const canonical = new URL(paths[lang]!, Astro.site);
+const altEn = paths.en && new URL(paths.en, Astro.site);
+const altJa = paths.ja && new URL(paths.ja, Astro.site);
+const otherHref = paths[other] ?? switchHref ?? pathFor(other, '');
+const nav = ['products', 'company', 'blog', 'contact'] as const;
 // Cloudflare Web Analytics (cookie-free). Token is public; set it in .env as PUBLIC_CF_BEACON_TOKEN.
 const beacon = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
 ---
@@ -31,11 +36,11 @@ const beacon = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
     <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={altEn} />
-    <link rel="alternate" hreflang="ja" href={altJa} />
-    <link rel="alternate" hreflang="x-default" href={altEn} />
+    {altEn && altJa && <link rel="alternate" hreflang="en" href={altEn} />}
+    {altEn && altJa && <link rel="alternate" hreflang="ja" href={altJa} />}
+    {altEn && altJa && <link rel="alternate" hreflang="x-default" href={altEn} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={site} />
     <meta property="og:title" content={fullTitle} />
     {description && <meta property="og:description" content={description} />}
@@ -52,7 +57,7 @@ const beacon = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
           ))}
         </nav>
         <div class="lang-switch">
-          <a href={pathFor(other, slug)} hreflang={other} lang={other}>{languages[other]}</a>
+          <a href={otherHref} hreflang={other} lang={other}>{languages[other]}</a>
         </div>
       </div>
     </header>

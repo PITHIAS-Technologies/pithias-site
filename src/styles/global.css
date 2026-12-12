@@ -48,6 +48,19 @@ main { padding: 3.5rem 0 5rem; min-height: 60vh; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 0.7rem 0.75rem; border-bottom: 1px solid var(--line); }
 .prose th { width: 32%; color: var(--muted); font-weight: 500; }
 
+/* Blog */
+.post-list { list-style: none; padding: 0; margin: 2rem 0 0; }
+.post-list li { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.post-list time, .post-date { display: block; font-size: 0.85rem; color: var(--muted); }
+.post-list a { font-size: 1.2rem; font-weight: 600; text-decoration: none; }
+.post-list a:hover { text-decoration: underline; }
+.post-list p { margin: 0.35rem 0 0; color: var(--muted); }
+.back { font-size: 0.9rem; margin: 0 0 1.5rem; }
+.back a { color: var(--muted); }
+.post-date { margin: -0.75rem 0 2rem; }
+.prose pre { background: var(--surface); padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.9rem; }
+.prose img { border-radius: 6px; }
+
 /* Home */
 .hero h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.2; margin: 0 0 1.75rem; letter-spacing: -0.02em; max-width: 22ch; }
 h1, h2, h3 { text-wrap: balance; }

@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import { render } from 'astro:content';
+import { t, pathFor, type Lang } from '../i18n/ui';
+import { postsIn, slugOf, formatDate, type Post } from '../lib/blog';
+
+interface Props { lang: Lang; post: Post }
+const { lang, post } = Astro.props;
+const other: Lang = lang === 'en' ? 'ja' : 'en';
+const slug = slugOf(post);
+const translated = (await postsIn(other)).some((p) => slugOf(p) === slug);
+const paths = {
+  [lang]: `${pathFor(lang, 'blog')}${slug}/`,
+  ...(translated ? { [other]: `${pathFor(other, 'blog')}${slug}/` } : {}),
+};
+const { Content } = await render(post);
+---
+<Base
+  lang={lang}
+  slug="blog"
+  title={post.data.title}
+  description={post.data.description}
+  paths={paths}
+  switchHref={translated ? undefined : pathFor(other, 'blog')}
+  ogType="article"
+>
+  <article class="wrap prose narrow">
+    <p class="back"><a href={pathFor(lang, 'blog')}>← {t(lang, 'nav.blog')}</a></p>
+    <h1>{post.data.title}</h1>
+    <p class="post-date"><time datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date, lang)}</time></p>
+    <Content />
+  </article>
+</Base>

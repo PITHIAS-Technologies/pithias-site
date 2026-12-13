@@ -39,8 +39,8 @@ img { max-width: 100%; height: auto; }
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; align-items: center; gap: 2rem; height: 4.25rem; }
-.wordmark { font-weight: 700; letter-spacing: 0.14em; color: var(--ink); text-decoration: none; font-size: 1.15rem; white-space: nowrap; }
-.wordmark span { font-weight: 400; letter-spacing: 0.02em; color: var(--muted); }
+.wordmark { display: flex; flex-shrink: 0; }
+.wordmark img { display: block; height: 34px; width: auto; }
 .site-nav { display: flex; gap: 1.5rem; margin-left: auto; }
 .site-nav a { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
 .site-nav a:hover, .site-nav a[aria-current='page'] { color: var(--brand); }
@@ -54,6 +54,9 @@ main { padding: 3.5rem 0 5rem; flex: 1 0 auto; }
 .prose table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 0.7rem 0.75rem; border-bottom: 1px solid var(--line); }
 .prose th { width: 32%; color: var(--muted); font-weight: 500; }
+/* Label-value tables (company page): no empty header row, label column only as wide as its text */
+.prose thead:not(:has(th:not(:empty))) { display: none; }
+.prose td:first-child { width: 1%; white-space: nowrap; padding-right: 2.5rem; color: var(--muted); }
 
 /* Blog */
 .post-list { list-style: none; padding: 0; margin: 2rem 0 0; }
@@ -107,6 +110,7 @@ h1, h2, h3 { text-wrap: balance; }
 .site-footer .copy { margin-left: auto; }
 
 @media (max-width: 640px) {
+  .prose td:first-child { width: 35%; white-space: normal; padding-right: 1rem; }
   .site-header .wrap { height: auto; flex-wrap: wrap; gap: 0.75rem 1.25rem; padding-top: 1rem; padding-bottom: 1rem; }
   .site-nav { margin-left: 0; order: 3; width: 100%; }
   .lang-switch { margin-left: auto; }

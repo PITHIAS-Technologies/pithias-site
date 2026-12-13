@@ -40,6 +40,8 @@ const beacon = import.meta.env.PROD ? '7a2a0cfa115a4304bc0a7a695b550307' : undef
     {altEn && altJa && <link rel="alternate" hreflang="ja" href={altJa} />}
     {altEn && altJa && <link rel="alternate" hreflang="x-default" href={altEn} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={site} />
     <meta property="og:title" content={fullTitle} />
@@ -50,7 +52,7 @@ const beacon = import.meta.env.PROD ? '7a2a0cfa115a4304bc0a7a695b550307' : undef
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="wordmark" href={pathFor(lang, '')}>PITHIAS <span>Technologies</span></a>
+        <a class="wordmark" href={pathFor(lang, '')}><img src="/logo.svg" alt="PITHIAS Technologies" width="151" height="34" /></a>
         <nav class="site-nav" aria-label="Main">
           {nav.map((s) => (
             <a href={pathFor(lang, s)} aria-current={s === slug ? 'page' : undefined}>{t(lang, `nav.${s}`)}</a>

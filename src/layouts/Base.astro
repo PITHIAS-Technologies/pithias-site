@@ -49,7 +49,7 @@ const beacon = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="wordmark" href={pathFor(lang, '')}>PITHIAS</a>
+        <a class="wordmark" href={pathFor(lang, '')}>PITHIAS <span>Technologies</span></a>
         <nav class="site-nav" aria-label="Main">
           {nav.map((s) => (
             <a href={pathFor(lang, s)} aria-current={s === slug ? 'page' : undefined}>{t(lang, `nav.${s}`)}</a>

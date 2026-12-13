@@ -34,7 +34,8 @@ img { max-width: 100%; height: auto; }
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; align-items: center; gap: 2rem; height: 4.25rem; }
-.wordmark { font-weight: 700; letter-spacing: 0.14em; color: var(--ink); text-decoration: none; font-size: 1.15rem; }
+.wordmark { font-weight: 700; letter-spacing: 0.14em; color: var(--ink); text-decoration: none; font-size: 1.15rem; white-space: nowrap; }
+.wordmark span { font-weight: 400; letter-spacing: 0.02em; color: var(--muted); }
 .site-nav { display: flex; gap: 1.5rem; margin-left: auto; }
 .site-nav a { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
 .site-nav a:hover, .site-nav a[aria-current='page'] { color: var(--brand); }

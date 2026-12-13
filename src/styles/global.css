@@ -68,7 +68,9 @@ h1, h2, h3 { text-wrap: balance; }
 :lang(ja) h1, :lang(ja) h2, :lang(ja) h3 { word-break: auto-phrase; }
 :lang(ja) .hero h1 { letter-spacing: 0; max-width: none; }
 /* Short Japanese text on the top page: break lines between phrases, not inside words */
-:lang(ja) .thread p, :lang(ja) .card p, :lang(ja) .cta p { word-break: auto-phrase; text-wrap: pretty; }
+:lang(ja) .lead, :lang(ja) .thread p, :lang(ja) .card p, :lang(ja) .cta p { word-break: auto-phrase; text-wrap: pretty; }
+.hero h1:has(+ .lead) { margin-bottom: 0.75rem; }
+.lead { font-size: clamp(1.15rem, 2.2vw, 1.4rem); font-weight: 600; color: var(--brand); margin: 0 0 1.75rem; }
 .thread { color: var(--muted); max-width: var(--narrow); }
 .thread p { margin: 0 0 0.6rem; }
 .section-title { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 4rem 0 1.25rem; }

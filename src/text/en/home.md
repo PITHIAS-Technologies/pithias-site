@@ -1,12 +1,13 @@
 ---
-# DRAFT (2026-12-12). Text to be reviewed by the CEO.
-description: PITHIAS Technologies builds technology that extracts values from documents and shows where each one came from.
-tagline: We pull values out of documents — and show where each one came from.
+# Decided by the CEO on 2026-12-13. Based on the Mission in Vision Mission.
+description: PITHIAS Technologies builds software that produces the evidence for regulated and audited work, so people can do the work.
+tagline: Software as Evidence
+lead: Software produces the evidence. People do the work.
 thread:
-  - What we build is technology that extracts data from documents and shows where every value came from.
-  - It started in pharmaceutical quality control (GMP), where the numbers in an analysis report need to be traced back to the original record.
-  - But GMP data stays inside each company. Annual securities reports, on the other hand, are open to anyone.
-  - So we apply the same technology to goodwill in M&A.
+  - In regulated and audited work, much of the day goes into creating records that prove the work was done right.
+  - We build software that produces that evidence, so people don't have to.
+  - We started in pharmaceutical quality control (GMP).
+  - We apply the same idea to explaining the basis for goodwill in M&A.
 products:
   - id: goodwill
     name: Justify / Goodwill Note

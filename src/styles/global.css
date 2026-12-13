@@ -94,3 +94,6 @@ h1, h2, h3 { text-wrap: balance; }
   .lang-switch { margin-left: auto; }
   .site-footer .copy { margin-left: 0; }
 }
+
+/* Embedded contact form (Zoho Forms) */
+.form-embed { display: block; width: 100%; height: 1250px; border: 0; margin: 1.5rem 0; }

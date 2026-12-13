@@ -12,7 +12,7 @@ const { frontmatter: fm } = files[`../text/${lang}/home.md`];
   <div class="wrap">
     <section class="hero">
       <h1>{fm.tagline}</h1>
-      {fm.lead && <p class="lead">{fm.lead}</p>}
+      {fm.lead && <p class="lead">{fm.lead.split(/(?<=[。.])\s*/).filter(Boolean).map((s: string) => <span>{s}</span>)}</p>}
       <div class="thread">
         {fm.thread.map((line: string) => <p>{line}</p>)}
       </div>

@@ -74,7 +74,11 @@ h1, h2, h3 { text-wrap: balance; }
 .lead { font-size: clamp(1.15rem, 2.2vw, 1.4rem); font-weight: 600; color: var(--brand); margin: 0 0 1.75rem; }
 .thread { color: var(--muted); max-width: 48rem; }
 /* When a line must wrap, split it into lines of similar length */
-.lead, .thread p { text-wrap: balance; }
+.thread p { text-wrap: balance; }
+/* Wrap the lead between sentences only */
+.lead span { display: inline-block; }
+.lead span + span { margin-left: 0.3em; }
+:lang(ja) .lead span + span { margin-left: 0; }
 .thread p { margin: 0 0 0.6rem; }
 .section-title { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 4rem 0 1.25rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }

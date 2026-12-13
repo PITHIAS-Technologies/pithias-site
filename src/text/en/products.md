@@ -8,7 +8,9 @@ description: Justify / Goodwill Note, OCR and MDA from PITHIAS Technologies.
 
 Products that keep the basis of an acquisition price and its goodwill on record, so it can be explained later.
 
-Coming soon.
+We are looking for partners for a proof of concept (PoC).
+
+[Talk to us about a PoC →](/contact/)
 
 <h2 id="ocr">OCR</h2>
 

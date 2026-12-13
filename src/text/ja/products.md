@@ -8,7 +8,9 @@ description: PITHIAS Technologies の製品：Justify ／ のれんノート、O
 
 買収価格とのれんの根拠を記録に残し、後から説明できるようにする製品です。
 
-準備中です。
+PoC（試験導入）先を募集しています。
+
+[PoC のご相談 →](/ja/contact/)
 
 <h2 id="ocr">OCR</h2>
 

@@ -11,8 +11,8 @@ products:
   - id: goodwill
     name: Justify / Goodwill Note
     summary: Products that keep the basis of an acquisition price and its goodwill on record, so it can be explained later.
-    note: Coming soon
-    link: false
+    note: Looking for PoC partners
+    href: /contact/
   - id: ocr
     name: OCR
     summary: Pull the values you need out of documents and turn them into data. Documents are not stored.

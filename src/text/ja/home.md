@@ -11,8 +11,8 @@ products:
   - id: goodwill
     name: Justify ／ のれんノート
     summary: 買収価格とのれんの根拠を記録に残し、後から説明できるようにする製品です。
-    note: 準備中
-    link: false
+    note: PoC 先を募集しています
+    href: /ja/contact/
   - id: ocr
     name: OCR
     summary: 書類から必要な値を抜き出して、データにします。書類は保存しません。

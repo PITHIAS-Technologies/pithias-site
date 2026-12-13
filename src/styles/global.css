@@ -22,6 +22,11 @@ body {
   background: var(--bg);
   line-height: 1.7;
   font-size: 1.0625rem;
+  /* Keep the footer at the bottom of the window on short pages */
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
 }
 :lang(ja) body, body:lang(ja) { line-height: 1.9; }
 a { color: var(--brand); }
@@ -43,7 +48,7 @@ img { max-width: 100%; height: auto; }
 .lang-switch a { color: var(--muted); }
 
 /* Main */
-main { padding: 3.5rem 0 5rem; min-height: 60vh; }
+main { padding: 3.5rem 0 5rem; flex: 1 0 auto; }
 .prose h1 { font-size: 2.1rem; line-height: 1.3; margin: 0 0 1.5rem; letter-spacing: -0.01em; }
 .prose h2 { font-size: 1.4rem; margin: 2.75rem 0 0.75rem; scroll-margin-top: 1.5rem; }
 .prose table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; }

@@ -14,7 +14,7 @@ This English version is provided for convenience. If it differs from the [Japane
 
 - Name: PITHIAS Technologies LLC (PITHIAS Technologies Godo Kaisha)
 - Representative: Seiichi Kageura
-- Address: Chiba City, Chiba, Japan (we will give the full address without delay on request)
+- Address: Chiba City, Chiba, Japan (we will disclose the full address without delay on request)
 
 ## 2. How we use personal information
 
@@ -30,11 +30,11 @@ We do not give personal data to third parties without your consent, except where
 
 ## 4. Cookies and analytics
 
-Our website does not use cookies. For analytics we use Cloudflare Web Analytics, which does not use cookies and does not identify visitors. The contact form (Zoho Forms) may use cookies so that the form works.
+Our website does not use cookies. For analytics we use Cloudflare Web Analytics, which does not use cookies and does not identify visitors.
 
 ## 5. Security
 
-We take necessary and appropriate measures to prevent personal data from being leaked or otherwise compromised. On request, we will tell you what these measures are without delay.
+We take necessary and appropriate measures to prevent personal data from being leaked or otherwise compromised. We will disclose these measures without delay on request.
 
 ## 6. Your requests
 

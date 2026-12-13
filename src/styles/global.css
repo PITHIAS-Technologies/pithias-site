@@ -29,7 +29,7 @@ a:hover { text-decoration-thickness: 2px; }
 img { max-width: 100%; height: auto; }
 
 .wrap { max-width: var(--wide); margin: 0 auto; padding: 0 1.5rem; }
-.narrow { max-width: var(--narrow); }
+.narrow { max-width: var(--narrow); margin-inline: auto; }
 
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); }

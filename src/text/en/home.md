@@ -8,17 +8,16 @@ thread:
   - But GMP data stays inside each company. Annual securities reports, on the other hand, are open to anyone.
   - So we apply the same technology to goodwill in M&A.
 products:
-  - id: ocr
-    name: OCR
-    summary: Extract values from documents, and see at a glance where in the source each value came from.
-    note: Patent pending
-  - id: mda
-    name: MDA
-    summary: Data integrity for QC laboratories, first built at the request of a pharmaceutical manufacturing site.
   - id: goodwill
     name: Justify / Goodwill Note
     summary: Products that keep the basis of an acquisition price and its goodwill on record, so it can be explained later.
     note: Coming soon
     link: false
+  - id: ocr
+    name: OCR
+    summary: Pull the values you need out of documents and turn them into data. Documents are not stored.
+  - id: mda
+    name: MDA
+    summary: Data integrity for QC laboratories, first built at the request of a pharmaceutical manufacturing site.
 cta: Questions about a product, or a project you have in mind?
 ---

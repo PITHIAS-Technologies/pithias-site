@@ -1,14 +1,18 @@
 ---
-# 下書き（2026-12-12）
+# 下書き（2026-12-13）
 title: 製品
-description: PITHIAS Technologies の製品：OCR、MDA、Justify ／ のれんノート
+description: PITHIAS Technologies の製品：Justify ／ のれんノート、OCR、MDA
 ---
+
+<h2 id="goodwill">Justify ／ のれんノート</h2>
+
+買収価格とのれんの根拠を記録に残し、後から説明できるようにする製品です。
+
+準備中です。
 
 <h2 id="ocr">OCR</h2>
 
-書類から値を抜き出し、それぞれの値が元の書類のどこにあったかを、ひと目で確かめられます。書類は保存しません。
-
-特許出願中。
+書類から必要な値を抜き出して、データにします。書類は保存しません。
 
 [料金とお申し込み →](https://extract.pithias.com/)
 
@@ -17,9 +21,3 @@ description: PITHIAS Technologies の製品：OCR、MDA、Justify ／ のれん�
 QC ラボのデータの信頼性を確保する仕組みです。製薬会社の工場の要望で開発し、その後、ほかの工場からもお問い合わせをいただいています。
 
 [お問い合わせ →](/ja/contact/)
-
-<h2 id="goodwill">Justify ／ のれんノート</h2>
-
-買収価格とのれんの根拠を記録に残し、後から説明できるようにする製品です。
-
-準備中です。

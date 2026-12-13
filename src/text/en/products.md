@@ -1,14 +1,18 @@
 ---
-# DRAFT (2026-12-12)
+# DRAFT (2026-12-13)
 title: Products
-description: OCR, MDA, and Justify / Goodwill Note from PITHIAS Technologies.
+description: Justify / Goodwill Note, OCR and MDA from PITHIAS Technologies.
 ---
+
+<h2 id="goodwill">Justify / Goodwill Note</h2>
+
+Products that keep the basis of an acquisition price and its goodwill on record, so it can be explained later.
+
+Coming soon.
 
 <h2 id="ocr">OCR</h2>
 
-Extract values from documents, and see at a glance where in the source each value came from. Documents are not stored.
-
-Patent pending.
+Pull the values you need out of documents and turn them into data. Documents are not stored.
 
 [Pricing and sign-up →](https://extract.pithias.com/)
 
@@ -17,9 +21,3 @@ Patent pending.
 Data integrity for QC laboratories. MDA was first built at the request of a pharmaceutical manufacturing site, and other sites have since asked about it.
 
 [Contact us →](/contact/)
-
-<h2 id="goodwill">Justify / Goodwill Note</h2>
-
-Products that keep the basis of an acquisition price and its goodwill on record, so it can be explained later.
-
-Coming soon.

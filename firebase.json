@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "pithias-site",
     "public": "dist",
     "ignore": ["firebase.json", "**/.*"],
     "cleanUrls": true,

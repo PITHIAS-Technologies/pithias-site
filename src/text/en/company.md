@@ -7,7 +7,7 @@ description: Company information of PITHIAS Technologies.
 | | |
 |---|---|
 | Company name | PITHIAS Technologies LLC (PITHIAS Technologies Godo Kaisha) |
-| Representative | Seiichi Kageura, CEO |
+| Representative | Seiichi Kageura |
 | Founded | December 3, 2020 (renamed from KG51 LLC in April 2024) |
 | Capital | 3.9 million yen |
 | Registered office | Chiba, Japan |

@@ -16,7 +16,7 @@ products:
     href: /contact/
   - id: ocr
     name: Extract
-    summary: OCR that pulls the values you need out of documents and turns them into data. Documents are not stored.
+    summary: OCR that automatically pulls the values you need out of documents and makes them ready to download. Neither the documents nor the extracted data are stored.
   - id: mda
     name: MDA
     summary: Data integrity for QC laboratories, first built at the request of a pharmaceutical manufacturing site.

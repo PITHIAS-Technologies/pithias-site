@@ -16,7 +16,7 @@ products:
     href: /ja/contact/
   - id: ocr
     name: Extract
-    summary: OCR で書類から必要な値を抜き出して、データにします。書類は保存しません。
+    summary: 書類から必要な値を自動で抜き出して、ダウンロード可能にする OCR です。書類も抽出したデータも保存しません。
   - id: mda
     name: MDA
     summary: QC ラボのデータの信頼性を確保する仕組み。製薬会社の工場の要望から生まれました。

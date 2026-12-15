@@ -14,7 +14,7 @@ We are looking for partners for a proof of concept (PoC).
 
 <h2 id="ocr">Extract</h2>
 
-OCR that pulls the values you need out of documents and turns them into data. Documents are not stored.
+OCR that automatically pulls the values you need out of documents and makes them ready to download. Neither the documents nor the extracted data are stored.
 
 [Pricing and sign-up →](https://extract.pithias.com/)
 

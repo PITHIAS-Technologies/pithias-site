@@ -1,7 +1,7 @@
 ---
 # 下書き（2026-12-13）
 title: 製品
-description: PITHIAS Technologies の製品：Justify ／ のれんノート、OCR、MDA
+description: PITHIAS Technologies の製品：Justify ／ のれんノート、Extract、MDA
 ---
 
 <h2 id="goodwill">Justify ／ のれんノート</h2>
@@ -12,9 +12,9 @@ PoC（試験導入）先を募集しています。
 
 [PoC のご相談 →](/ja/contact/)
 
-<h2 id="ocr">OCR</h2>
+<h2 id="ocr">Extract</h2>
 
-書類から必要な値を抜き出して、データにします。書類は保存しません。
+OCR で書類から必要な値を抜き出して、データにします。書類は保存しません。
 
 [料金とお申し込み →](https://extract.pithias.com/)
 

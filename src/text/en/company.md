@@ -12,4 +12,4 @@ description: Company information of PITHIAS Technologies.
 | Capital | 3.9 million yen |
 | Registered office | Chiba, Japan |
 | Phone | +81-50-6875-5248 |
-| Business | Software development and services (Justify / Goodwill Note, OCR, MDA) |
+| Business | Software development and services (Justify / Goodwill Note, Extract, MDA) |

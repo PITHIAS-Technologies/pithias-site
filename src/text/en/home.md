@@ -15,8 +15,8 @@ products:
     note: Looking for PoC partners
     href: /contact/
   - id: ocr
-    name: OCR
-    summary: Pull the values you need out of documents and turn them into data. Documents are not stored.
+    name: Extract
+    summary: OCR that pulls the values you need out of documents and turns them into data. Documents are not stored.
   - id: mda
     name: MDA
     summary: Data integrity for QC laboratories, first built at the request of a pharmaceutical manufacturing site.

@@ -1,7 +1,7 @@
 ---
 # DRAFT (2026-12-13)
 title: Products
-description: Justify / Goodwill Note, OCR and MDA from PITHIAS Technologies.
+description: Justify / Goodwill Note, Extract and MDA from PITHIAS Technologies.
 ---
 
 <h2 id="goodwill">Justify / Goodwill Note</h2>
@@ -12,9 +12,9 @@ We are looking for partners for a proof of concept (PoC).
 
 [Talk to us about a PoC →](/contact/)
 
-<h2 id="ocr">OCR</h2>
+<h2 id="ocr">Extract</h2>
 
-Pull the values you need out of documents and turn them into data. Documents are not stored.
+OCR that pulls the values you need out of documents and turns them into data. Documents are not stored.
 
 [Pricing and sign-up →](https://extract.pithias.com/)
 

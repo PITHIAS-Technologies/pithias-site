@@ -15,8 +15,8 @@ products:
     note: PoC 先を募集しています
     href: /ja/contact/
   - id: ocr
-    name: OCR
-    summary: 書類から必要な値を抜き出して、データにします。書類は保存しません。
+    name: Extract
+    summary: OCR で書類から必要な値を抜き出して、データにします。書類は保存しません。
   - id: mda
     name: MDA
     summary: QC ラボのデータの信頼性を確保する仕組み。製薬会社の工場の要望から生まれました。

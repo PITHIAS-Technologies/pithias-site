@@ -11,7 +11,7 @@ thread:
 products:
   - id: goodwill
     name: Justify ／ のれんノート
-    summary: 買収価格とのれんの根拠を記録に残し、後から説明できるようにする製品です。
+    summary: のれん減損テスト向け業務システムとデータプラットフォームです。
     note: PoC 先を募集しています
     href: /ja/contact/
   - id: ocr
@@ -19,6 +19,6 @@ products:
     summary: 書類から必要な値を自動で抜き出して、ダウンロード可能にする OCR です。書類も抽出したデータも保存しません。
   - id: mda
     name: MDA
-    summary: QC ラボのデータの信頼性を確保する仕組み。製薬会社の工場の要望から生まれました。
+    summary: RS-232C や FTP 接続等の分析機器が出力するデータを自動保存するシステムです。
 cta: 製品について、またはご検討中の案件について、お気軽にご相談ください。
 ---

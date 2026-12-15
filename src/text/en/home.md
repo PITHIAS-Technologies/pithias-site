@@ -11,7 +11,7 @@ thread:
 products:
   - id: goodwill
     name: Justify / Goodwill Note
-    summary: Products that keep the basis of an acquisition price and its goodwill on record, so it can be explained later.
+    summary: A business system and data platform for goodwill impairment testing.
     note: Looking for PoC partners
     href: /contact/
   - id: ocr
@@ -19,6 +19,6 @@ products:
     summary: OCR that automatically pulls the values you need out of documents and makes them ready to download. Neither the documents nor the extracted data are stored.
   - id: mda
     name: MDA
-    summary: Data integrity for QC laboratories, first built at the request of a pharmaceutical manufacturing site.
+    summary: A system that automatically stores the data from analytical instruments connected over RS-232C, FTP and similar links.
 cta: Questions about a product, or a project you have in mind?
 ---

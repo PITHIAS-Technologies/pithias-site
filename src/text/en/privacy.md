@@ -50,4 +50,4 @@ Email: [info@pithias.com](mailto:info@pithias.com)
 
 If we change this policy, the new policy takes effect when it is posted on this page.
 
-Last updated: [date of publication]
+Last updated: December 15, 2026
